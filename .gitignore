@@ -1,0 +1,6 @@
+# 排除特定資料夾及其下所有內容
+Pineapple_image/
+result/
+model_dataset/
+
+Crop-Classification-Project-Report.pptx
